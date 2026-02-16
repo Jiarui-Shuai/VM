@@ -1,0 +1,8 @@
+# VS folder
+.vs/
+
+
+# Executeable
+*.exe
+VM/
+
